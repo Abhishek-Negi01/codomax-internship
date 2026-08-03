@@ -18,7 +18,7 @@ This repository documents the day-wise tasks, code, and outcomes completed durin
 ## Repository Structure
 
 ```
-├── AI_ML_DS_Internship_Day1_to_11.ipynb   # Notebook covering Day 1–11 tasks
+├── notebook.ipynb   # Notebook covering Day 1–11 tasks
 ├── data/
 │   ├── student_scores.csv                 # Raw dataset (with missing values & duplicates)
 │   └── student_scores_clean.csv           # Cleaned dataset (output of Day 5)
