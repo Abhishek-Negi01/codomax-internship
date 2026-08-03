@@ -1,4 +1,6 @@
-numpy
 pandas
+numpy
 matplotlib
 scikit-learn
+joblib
+jupyter
