@@ -29,22 +29,22 @@ This repository documents the day-wise tasks, code, and outcomes completed durin
 
 ## Progress Log
 
-| Day | Focus                                                                                                 | Status  |
-| --- | ----------------------------------------------------------------------------------------------------- | ------- |
-| 1   | Environment setup (Python, VS Code, Jupyter, Git), AI/ML/DS basics, GitHub repo, first Python program | Done    |
-| 2   | Python basics — variables, data types, operators, loops, functions                                    | Done    |
-| 3   | NumPy — arrays, indexing, mathematical operations                                                     | Done    |
-| 4   | Pandas — loading and exploring the student score dataset                                              | Done    |
-| 5   | Data cleaning — missing values, duplicates, dataset statistics                                        | Done    |
-| 6   | Data visualization — scatter, bar, and line charts with Matplotlib                                    | Done    |
-| 7   | ML basics — supervised learning, train-test split, Linear Regression concepts                         | Done    |
-| 8   | Building the model — Linear Regression trained with Scikit-learn                                      | Done    |
-| 9   | Prediction — predicting scores from study hours                                                       | Done    |
-| 10  | Model evaluation — MAE, MSE, R² Score                                                                 | Done    |
-| 11  | Prediction app — simple study-hours-to-score prediction program                                       | Done    |
-| 12  | Consolidated Day 1–11 notebook, dataset, and trained model finalized                                  | Done    |
-| 13  | Branch review and merge into `main`                                                                   | Done    |
-| 14  | Screenshots / supporting documentation (to be added if required)                                      | Planned |
+| Day | Focus                                                                                                 | Status |
+| --- | ----------------------------------------------------------------------------------------------------- | ------ |
+| 1   | Environment setup (Python, VS Code, Jupyter, Git), AI/ML/DS basics, GitHub repo, first Python program | Done   |
+| 2   | Python basics — variables, data types, operators, loops, functions                                    | Done   |
+| 3   | NumPy — arrays, indexing, mathematical operations                                                     | Done   |
+| 4   | Pandas — loading and exploring the student score dataset                                              | Done   |
+| 5   | Data cleaning — missing values, duplicates, dataset statistics                                        | Done   |
+| 6   | Data visualization — scatter, bar, and line charts with Matplotlib                                    | Done   |
+| 7   | ML basics — supervised learning, train-test split, Linear Regression concepts                         | Done   |
+| 8   | Building the model — Linear Regression trained with Scikit-learn                                      | Done   |
+| 9   | Prediction — predicting scores from study hours                                                       | Done   |
+| 10  | Model evaluation — MAE, MSE, R² Score                                                                 | Done   |
+| 11  | Prediction app — simple study-hours-to-score prediction program                                       | Done   |
+| 12  | Consolidated Day 1–11 notebook, dataset, and trained model finalized                                  | Done   |
+| 13  | Branch review and merge into `main`                                                                   | Done   |
+| 14  | Screenshots / supporting documentation (to be added if required)                                      | Done   |
 
 ## How to Run
 
